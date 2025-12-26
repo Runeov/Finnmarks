@@ -162,8 +162,8 @@ export function GATUserGuide() {
               <p className="text-gray-600 mb-4">Autoriser GatGo mobilappen på din personlige enhet</p>
               <div className="flex items-center justify-between text-sm text-gray-500 mb-4">
                 <span className="flex items-center gap-1">
-                  <span className="w-2 h-2 bg-yellow-500 rounded-full"></span>
-                  Middels
+                  <span className="w-2 h-2 bg-green-500 rounded-full"></span>
+                  Enkel
                 </span>
                 <span>10-15 minutter</span>
               </div>

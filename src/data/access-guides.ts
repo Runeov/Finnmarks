@@ -243,7 +243,7 @@ export const accessGuides: Guide[] = [
     ],
     category: 'mobile',
     interface: 'gatgo',
-    complexity: 'intermediate',
+    complexity: 'basic',
     estimatedTime: '10-15 minutter',
     steps: [
       {
